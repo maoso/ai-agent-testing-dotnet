@@ -1,0 +1,47 @@
+[
+  {
+    "orderId": "ORD-1001",
+    "customerName": "Alice Johnson",
+    "item": "Wireless Headphones",
+    "category": "Electronics",
+    "orderDate": "2026-11-18",
+    "status": "Delivered",
+    "amountEur": 129.99
+  },
+  {
+    "orderId": "ORD-1002",
+    "customerName": "Bruno Martins",
+    "item": "Mechanical Keyboard",
+    "category": "Electronics",
+    "orderDate": "2026-09-15",
+    "status": "Delivered",
+    "amountEur": 89.50
+  },
+  {
+    "orderId": "ORD-1003",
+    "customerName": "Chloe Dubois",
+    "item": "C# in Depth (e-book)",
+    "category": "Digital",
+    "orderDate": "2026-11-20",
+    "status": "Delivered",
+    "amountEur": 39.99
+  },
+  {
+    "orderId": "ORD-1004",
+    "customerName": "Diego Rossi",
+    "item": "Smart Desk Lamp",
+    "category": "Home",
+    "orderDate": "2026-11-05",
+    "status": "Cancelled",
+    "amountEur": 59.00
+  },
+  {
+    "orderId": "ORD-1005",
+    "customerName": "Emma Schmidt",
+    "item": "USB-C Charging Cable",
+    "category": "Electronics",
+    "orderDate": "2026-11-25",
+    "status": "InTransit",
+    "amountEur": 19.99
+  }
+]
