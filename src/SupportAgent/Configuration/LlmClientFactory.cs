@@ -49,8 +49,8 @@ public static class LlmClientFactory
         if (string.IsNullOrWhiteSpace(settings.ApiKey) && !IsLocalEndpoint(endpoint))
         {
             throw new InvalidOperationException(
-                $"{ApiKeyVariable} is required for non-local endpoints such as GitHub Models " +
-                "and Groq. For local Ollama, omit it; for cloud providers, set it to your API key.");
+                $"{ApiKeyVariable} is required for non-local endpoints such as Groq. " +
+                "For local Ollama, omit it; for cloud providers, set it to your API key.");
         }
 
         // Ollama ignores the Authorization header, but the OpenAI SDK requires a

@@ -19,26 +19,3 @@ public sealed record Order
 
     public required decimal AmountEur { get; init; }
 }
-
-/// <summary>
-/// Product categories relevant to the returns policy.
-/// </summary>
-public enum ProductCategory
-{
-    Electronics,
-    Home,
-    Digital,
-    Apparel
-}
-
-/// <summary>
-/// Lifecycle states for an order.
-/// </summary>
-public enum OrderStatus
-{
-    Pending,
-    Shipped,
-    InTransit,
-    Delivered,
-    Cancelled
-}

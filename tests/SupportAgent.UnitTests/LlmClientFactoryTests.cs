@@ -31,7 +31,7 @@ public sealed class LlmClientFactoryTests
     [Test]
     public void GetEndpoint_WithMissingBaseUrl_ThrowsClearError()
     {
-        var settings = new LlmClientSettings(null, null, "gpt-4o-mini");
+        var settings = new LlmClientSettings(null, null, "openai/gpt-oss-120b");
 
         Action act = () => settings.GetEndpoint();
 
@@ -58,7 +58,7 @@ public sealed class LlmClientFactoryTests
         var settings = new LlmClientSettings(
             "https://api.groq.com/openai/v1",
             null,
-            "llama-3.3-70b-versatile");
+            "openai/gpt-oss-120b");
 
         Action act = () => LlmClientFactory.CreateChatClient(settings);
 

@@ -27,8 +27,8 @@ public sealed record LlmClientSettings(string? BaseUrl, string? ApiKey, string? 
         {
             throw new InvalidOperationException(
                 $"{LlmClientFactory.BaseUrlVariable} is not set. Set it to an " +
-                "OpenAI-compatible endpoint such as https://models.inference.ai.azure.com, " +
-                "https://api.groq.com/openai/v1, or http://localhost:11434/v1.");
+                "OpenAI-compatible endpoint such as https://api.groq.com/openai/v1 " +
+                "or http://localhost:11434/v1.");
         }
 
         if (!Uri.TryCreate(BaseUrl.Trim(), UriKind.Absolute, out var endpoint) ||
@@ -52,7 +52,7 @@ public sealed record LlmClientSettings(string? BaseUrl, string? ApiKey, string? 
         {
             throw new InvalidOperationException(
                 $"{LlmClientFactory.ModelVariable} is not set. Set it to a model name such as " +
-                "gpt-4o-mini, llama-3.3-70b-versatile, or qwen2.5:7b.");
+                "openai/gpt-oss-120b or qwen2.5:7b.");
         }
 
         return Model.Trim();

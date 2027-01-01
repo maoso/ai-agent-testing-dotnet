@@ -25,11 +25,10 @@ internal static class LlmTestConfiguration
                 Live LLM test skipped because LLM_BASE_URL and/or LLM_MODEL are not set.
 
                 To run live LLM tests, configure an OpenAI-compatible endpoint:
-                  LLM_BASE_URL   GitHub Models: https://models.inference.ai.azure.com
-                                 Groq:          https://api.groq.com/openai/v1
-                                 Ollama:        http://localhost:11434/v1
-                  LLM_API_KEY    Required for GitHub Models and Groq; omit for local Ollama.
-                  LLM_MODEL      gpt-4o-mini, llama-3.3-70b-versatile, or qwen2.5:7b
+                  LLM_BASE_URL   Groq:    https://api.groq.com/openai/v1
+                                 Ollama:  http://localhost:11434/v1
+                  LLM_API_KEY    Required for Groq; omit for local Ollama.
+                  LLM_MODEL      openai/gpt-oss-120b or qwen2.5:7b
 
                 See README.md > Quick Start for full setup instructions.
                 """);
